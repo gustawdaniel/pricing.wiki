@@ -1,0 +1,46 @@
+Profiler
+--------
+
+========================================= ======== ===================================================
+ Name                                      Method   Path                                              
+========================================= ======== ===================================================
+ _wdt                                      ANY      /_wdt/{token}                                      
+ _profiler_home                            ANY      /_profiler/                                        
+ _profiler_search                          ANY      /_profiler/search                                  
+ _profiler_search_bar                      ANY      /_profiler/search_bar                              
+ _profiler_info                            ANY      /_profiler/info/{about}                            
+ _profiler_phpinfo                         ANY      /_profiler/phpinfo                                 
+ _profiler_search_results                  ANY      /_profiler/{token}/search/results                  
+ _profiler                                 ANY      /_profiler/{token}                                 
+ _profiler_router                          ANY      /_profiler/{token}/router                          
+ _profiler_exception                       ANY      /_profiler/{token}/exception                       
+ _profiler_exception_css                   ANY      /_profiler/{token}/exception.css                   
+ _twig_error_test                          ANY      /_error/{code}.{_format}   
+========================================= ======== ===================================================
+
+Web
+--------
+
+========================================= ======== ===================================================
+ Name                                      Method   Path                                              
+========================================= ======== ===================================================
+ homepage                                  ANY      /                                                  
+========================================= ======== ===================================================
+
+API
+--------
+
+========================================= ======== ===================================================
+ Name                                      Method   Path                                              
+========================================= ======== ===================================================
+ app_api_client_createclient               POST     /api/clients                                       
+ app_api_client_showclient                 GET      /api/clients/{token}                               
+ app_api_product_createproduct             POST     /api/clients/{token}/products                      
+ app_api_product_showproducts              GET      /api/clients/{token}/products                      
+ app_api_tax_createtax                     POST     /api/taxes                                         
+ app_api_tax_showtax                       GET      /api/taxes                                         
+ app_api_transaction_createtransaction     POST     /api/clients/{token}/transactions                  
+ app_api_transaction_createtransaction_1   POST     /api/clients/{token}/products/{name}/transactions  
+ app_api_transaction_showtransaction       GET      /api/clients/{token}/transactions                  
+ app_api_transaction_showtransaction_1     GET      /api/clients/{token}/products/{name}/transactions  
+========================================= ======== ===================================================
